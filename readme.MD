@@ -88,6 +88,6 @@ Both perspectives are valid. Communication serves different purposes for differe
 
 ## Author
 
-Marcela — Analytics & AI Engineer
+Marcela De Leon — Analytics & AI Engineer
 Building in public while transitioning into AI Engineering.
-[GitHub](https://github.com/marcedl) · [LinkedIn](https://www.linkedin.com/in/marcela-de-leon)
+[GitHub](https://github.com/marcedl) · [LinkedIn](https://www.linkedin.com/in/marcedl)
